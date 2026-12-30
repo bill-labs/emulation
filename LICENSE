@@ -1,0 +1,7 @@
+Shared emulation components used by MSXBox and other emulators
+Copyright (C) 2026 the emulation contributors.
+
+This software is distributed under the GNU General Public License version 3
+or, at your option, any later version. See COPYING for the complete terms.
+
+The original first-party Z80 and AY source history and notices are preserved.
